@@ -20573,7 +20573,7 @@ header .hamburger-menu-simple,
 /* 3. Text & Accent Overrides */
 .text-olive-green,
 .text-light-green {
-  color: rgba(255, 51, 255, 0.9) !important;
+  color: rgba(252, 251, 169, 0.9) !important;
 }
 
 /* 4. Loader Styles */
@@ -20630,8 +20630,8 @@ header .hamburger-menu-simple,
 }
 
 .loader-btn {
-  background-color: rgba(255, 51, 255, 0.9);
-  color: #000;
+  background-color: rgb(254 255 26);
+  color: #fcfba9;
   border: none;
   padding: 15px 50px;
   font-size: 1.2rem;
@@ -20797,7 +20797,7 @@ header .hamburger-menu-simple,
 }
 
 .loader-btn {
-  background-color: rgba(255, 51, 255, 0.9);
+  background-color: rgba(254 255 26, 0.9);
   color: #000;
   border: none;
   padding: 15px 50px;
