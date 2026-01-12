@@ -4430,7 +4430,7 @@ $(document).ready(function () {
        CA BUTTON LOGIC
        ========================================= */
   const $caBtn = $("#ca-btn");
-  const contractAddress = "0xcomingsoon";
+  const contractAddress = "0x57d67ad24348a3ad2ef7aba4f88f2eab1af0d039";
   let isCopied = false;
 
   // 1. Hover Logic (Desktop Only)
